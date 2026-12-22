@@ -100,65 +100,65 @@ Supports HTML reporting, Allure results and failure-related diagnostic artifacts
 
 ```text
 playwright-automation-practicesoftwaretesting/
-│
-├── .github/
-│   └── workflows/
-│       └── tests.yml
-│
-├── config/
-│   ├── __init__.py
-│   └── settings.py
-│
-├── pages/
-│   ├── __init__.py
-│   ├── base_page.py
-│   ├── categories_page.py
-│   ├── header_page.py
-│   ├── practice_header_page.py
-│   ├── product_comparison_page.py
-│   ├── product_details_page.py
-│   └── rentals_page.py
-│
-├── tests/
-│   ├── __init__.py
-│   ├── ui/
-│   │   ├── __init__.py
-│   │   ├── test_categories.py
-│   │   ├── test_header.py
-│   │   ├── test_product_comparison.py
-│   │   ├── test_product_details.py
-│   │   └── test_rentals.py
-│   │
-│   └── unit/
-│       └── __init__.py
-│
-├── utilities/
-│   ├── __init__.py
-│   └── logger.py
-│
-├── docs/
-│   └── PROJECT_DOCUMENTATION.md
-│
-├── reports/
-│   └── .gitkeep
-│
-├── test_data/
-│   └── .gitkeep
-│
-├── .env.example
-├── .gitignore
-├── conftest.py
-├── pytest.ini
-├── requirements.txt
-├── POM_REFACTOR_NOTES.md
-└── README.md
+â”‚
+â”œâ”€â”€ .github/
+â”‚   â””â”€â”€ workflows/
+â”‚       â””â”€â”€ tests.yml
+â”‚
+â”œâ”€â”€ config/
+â”‚   â”œâ”€â”€ __init__.py
+â”‚   â””â”€â”€ settings.py
+â”‚
+â”œâ”€â”€ pages/
+â”‚   â”œâ”€â”€ __init__.py
+â”‚   â”œâ”€â”€ base_page.py
+â”‚   â”œâ”€â”€ categories_page.py
+â”‚   â”œâ”€â”€ header_page.py
+â”‚   â”œâ”€â”€ practice_header_page.py
+â”‚   â”œâ”€â”€ product_comparison_page.py
+â”‚   â”œâ”€â”€ product_details_page.py
+â”‚   â””â”€â”€ rentals_page.py
+â”‚
+â”œâ”€â”€ tests/
+â”‚   â”œâ”€â”€ __init__.py
+â”‚   â”œâ”€â”€ ui/
+â”‚   â”‚   â”œâ”€â”€ __init__.py
+â”‚   â”‚   â”œâ”€â”€ test_categories.py
+â”‚   â”‚   â”œâ”€â”€ test_header.py
+â”‚   â”‚   â”œâ”€â”€ test_product_comparison.py
+â”‚   â”‚   â”œâ”€â”€ test_product_details.py
+â”‚   â”‚   â””â”€â”€ test_rentals.py
+â”‚   â”‚
+â”‚   â””â”€â”€ unit/
+â”‚       â””â”€â”€ __init__.py
+â”‚
+â”œâ”€â”€ utilities/
+â”‚   â”œâ”€â”€ __init__.py
+â”‚   â””â”€â”€ logger.py
+â”‚
+â”œâ”€â”€ docs/
+â”‚   â””â”€â”€ PROJECT_DOCUMENTATION.md
+â”‚
+â”œâ”€â”€ reports/
+â”‚   â””â”€â”€ .gitkeep
+â”‚
+â”œâ”€â”€ test_data/
+â”‚   â””â”€â”€ .gitkeep
+â”‚
+â”œâ”€â”€ .env.example
+â”œâ”€â”€ .gitignore
+â”œâ”€â”€ conftest.py
+â”œâ”€â”€ pytest.ini
+â”œâ”€â”€ requirements.txt
+â”œâ”€â”€ POM_REFACTOR_NOTES.md
+â””â”€â”€ README.md
 ```
 
 Runtime directories may also be created for screenshots, videos, traces, logs and Allure results.
 
 ## 6. Framework Components
 
-### 6.1 Configuration – settings.py
+### 6.1 Configuration â€“ settings.py
 
 The settings module loads configuration from the local `.env` file using `python-dotenv`.
 
@@ -175,7 +175,7 @@ Available configuration variables:
 
 The actual test environment should be configured through `.env`.
 
-### 6.2 Base Page – base_page.py
+### 6.2 Base Page â€“ base_page.py
 
 The BasePage class provides reusable Playwright operations.
 
@@ -209,7 +209,7 @@ The framework includes the following page modules:
 
 The active test modules use their corresponding page objects to perform browser interactions and validation.
 
-### 6.4 Pytest Fixtures – conftest.py
+### 6.4 Pytest Fixtures â€“ conftest.py
 
 The central `conftest.py` file manages test setup and teardown.
 
@@ -228,9 +228,9 @@ Key responsibilities:
 - Saving traces for failed test calls.
 - Attaching available diagnostic evidence to Allure.
 
-The browser context uses a viewport of 1440 × 900.
+The browser context uses a viewport of 1440 Ã— 900.
 
-### 6.5 Logging – logger.py
+### 6.5 Logging â€“ logger.py
 
 The utility logger provides reusable application-level logging functionality.
 
@@ -275,15 +275,15 @@ File: `tests/ui/test_header.py`
 
 Coverage includes:
 
-- TC001 – TOOLSHOP logo visibility.
-- TC002 – Logo navigation to home.
-- TC003 – Home link navigation.
-- TC004 – Categories dropdown options.
-- TC006 – Contact page navigation.
-- TC007 – Sign-in page navigation.
-- TC008 – Default English language.
-- TC009 – Language dropdown options.
-- TC010 – Website language switching.
+- TC001 â€“ TOOLSHOP logo visibility.
+- TC002 â€“ Logo navigation to home.
+- TC003 â€“ Home link navigation.
+- TC004 â€“ Categories dropdown options.
+- TC006 â€“ Contact page navigation.
+- TC007 â€“ Sign-in page navigation.
+- TC008 â€“ Default English language.
+- TC009 â€“ Language dropdown options.
+- TC010 â€“ Website language switching.
 
 ### 8.2 Categories Module
 
@@ -291,13 +291,13 @@ File: `tests/ui/test_categories.py`
 
 Coverage includes:
 
-- TC005 – Hand Tools category navigation.
-- TC011 – Hand Tools relevant products.
-- TC012 – Hand Tools pagination (page 2 and page 3).
-- TC013 – Power Tools relevant products.
-- TC014 – Other category relevant products.
-- TC015 – Other category pagination.
-- TC016 – Special Tools category products.
+- TC005 â€“ Hand Tools category navigation.
+- TC011 â€“ Hand Tools relevant products.
+- TC012 â€“ Hand Tools pagination (page 2 and page 3).
+- TC013 â€“ Power Tools relevant products.
+- TC014 â€“ Other category relevant products.
+- TC015 â€“ Other category pagination.
+- TC016 â€“ Special Tools category products.
 
 ### 8.3 Product Comparison Module
 
@@ -305,7 +305,7 @@ File: `tests/ui/test_product_comparison.py`
 
 Coverage includes:
 
-- TC022 – Compare button visibility and enabled-state verification.
+- TC022 â€“ Compare button visibility and enabled-state verification.
 
 **Coverage limitation:** The current test verifies the availability of the compare button. It does not establish that the complete product comparison workflow works correctly.
 
@@ -315,7 +315,7 @@ File: `tests/ui/test_product_details.py`
 
 Coverage includes:
 
-- TC025 – Crane related-product relevance verification.
+- TC025 â€“ Crane related-product relevance verification.
 - Validation that unrelated Cordless Drill products are not displayed in the tested related-products area.
 
 ### 8.5 Rentals Module
@@ -324,9 +324,9 @@ File: `tests/ui/test_rentals.py`
 
 Coverage includes:
 
-- TC017 – Rental category product listing.
-- TC018 – Excavator rental product details.
-- TC021 – Duration slider and rental price update.
+- TC017 â€“ Rental category product listing.
+- TC018 â€“ Excavator rental product details.
+- TC021 â€“ Duration slider and rental price update.
 
 ### 8.6 Test Collection Summary
 
@@ -452,7 +452,7 @@ The configured workflow includes:
 6. UI test execution.
 7. Test report and evidence artifact upload.
 
-**Known configuration issue:** The currently inspected workflow sets `BASE_URL` to SauceDemo, while the framework's active test suite targets Practice Software Testing. This mismatch must be corrected and verified before treating the workflow as a reliable CI pipeline.
+**CI configuration:** GitHub Actions is configured to run the UI test suite against Practice Software Testing (https://practicesoftwaretesting.com/). CI execution results should be verified through the GitHub Actions tab.
 
 ## 14. Security Best Practices
 
