@@ -11,12 +11,10 @@ jobs:
     runs-on: ubuntu-latest
 
     env:
-      BASE_URL: https://www.saucedemo.com/
+      BASE_URL: https://practicesoftwaretesting.com/
       HEADLESS: "true"
       DEFAULT_TIMEOUT: "10000"
       NAVIGATION_TIMEOUT: "30000"
-      TEST_USERNAME: standard_user
-      TEST_PASSWORD: secret_sauce
 
     steps:
       - name: Checkout repository
